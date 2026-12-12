@@ -1,6 +1,6 @@
 # Usage in configuration.nix:
-#   imports = [ ./ohm-vpn.nix ];
-#   By default this is set to true in this file. You can still turn it off by setting it to false in configuration.nix: services.ohmVpn.enable = true;
+#   Import the file: imports = [ ./ohm-vpn.nix ];
+#   Enable the service: services.ohmVpn.enable = true;
 #
 # Connect:     ohm-vpn-connect                (prompts for your my.ohm username)
 #              ohm-vpn-connect USERNAME       (pass the username directly)
@@ -151,7 +151,7 @@ in
   };
 
  config = lib.mkMerge [
-  { services.ohmVpn.enable = lib.mkDefault true; }
+  { services.ohmVpn.enable = lib.mkDefault false; }
 
   (lib.mkIf cfg.enable {
     environment.systemPackages = [
