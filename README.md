@@ -1,8 +1,8 @@
 # NixOS module for TH Nürnberg Ohm VPN connection
-A module so any NixOS user can connect to Ohm VPN.
+A module so students of TH Nürnberg who use NixOS can connect to Ohm VPN.
 
 # Installation
-1. Clone repo/download .nix file
+1. Clone the repo
 2. Place ohm-vpn.nix in /etc/nixos
 3. Add `./ohm-vpn.nix` to /etc/nixos/configuration.nix, at the top to imports. So it **may** look like:
 ```nix
