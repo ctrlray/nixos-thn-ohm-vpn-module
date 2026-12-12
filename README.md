@@ -23,3 +23,6 @@ Enter your Ohm credentials (for my.ohm).
 Run `ohm-vpn-disconnect`
 ## Check status (is connected or not)
 Run `ohm-vpn-status`: exit code 0 means connected, 1 means not connected.
+
+# License
+This program is licensed under AGPL-3.0-or-later.
